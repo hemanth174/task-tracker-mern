@@ -65,8 +65,6 @@ function App() {
           API_URL={API_URL}
         />
       </section>
-
-      {/* Segmented Control Filter Tabs */}
       <nav className="flex p-1 bg-slate-900 border border-slate-800/80 rounded-xl gap-1">
         <button 
           onClick={() => setFilter('all')} 
