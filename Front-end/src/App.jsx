@@ -3,7 +3,7 @@ import axios from 'axios';
 import TaskForm from './components/TaskForm';
 import TaskItem from './components/TaskItem';
 
-const API_URL = "http://localhost:5000/api/tasks";
+const API_URL = "https://task-tracker-mern-xiir.onrender.com/api/tasks";
 
 function App() {
   const [tasks, setTasks] = useState([]);
